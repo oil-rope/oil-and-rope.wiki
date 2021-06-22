@@ -5,7 +5,7 @@ The tables below show the current RESTful web service architecture implemented i
 ## Table of contents
 
 - Architecture
-  - [Chat](#user)
+  - [User](#user)
 
 ## User
 
